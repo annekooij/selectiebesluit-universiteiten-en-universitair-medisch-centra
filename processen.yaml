@@ -1,0 +1,63 @@
+metadata:
+  titel: "Selectielijst Universiteiten en Universitair Medische Centra 2020"
+  bron: "Selectielijst_universiteiten_en_Universitair_medische_centra_2020.pdf"
+  vastgesteld:
+    datum: "2020-01-29"
+    staatscourant: "5156"
+  ingangsdatum: "2020-01-01"
+
+processen:
+  - nummer: 1
+    kernomschrijving: "Besturen instellingen"
+    proces: "Het in-/aanstellen van een bestuur."
+    actor:
+      - "Raad van Toezicht"
+    grondslag:
+      - "WHW art. 9.3"
+      - "WHW art. 12.4"
+    informatieobjecten:
+      - "Besluit"
+    waardering:
+      type: "Bewaren"
+      criterium: "SA-B4"
+      termijn: "Permanent"
+    andere_waardering:
+      - omschrijving: "Niet doorgegaan"
+        type: "V"
+        termijn: "5 jaar na afhandeling"
+    soort_waardering: "Indicatief"
+    opmerkingen: null
+
+  - nummer: 2
+    kernomschrijving: "Bestuursleden aanstellingen"
+    proces: "Het aanstellen van een bestuurslid."
+    actor:
+      - "Raad van Toezicht"
+    grondslag:
+      - "WHW art. 9.3"
+      - "WHW art. 12.4"
+      - "WOR art. 30"
+      - "WMCZ art. 3"
+    informatieobjecten:
+      - "Benoeming"
+      - "Regels omtrent voordracht of benoeming"
+      - "Voordracht"
+      - "Advies"
+    waardering:
+      type: "Bewaren"
+      criterium: "SA-B4"
+      termijn: "Permanent"
+    andere_waardering:
+      - omschrijving: "Vicevoorzitter of student als assessor"
+        type: "V"
+        termijn: "5 jaar na einde aanstelling"
+      - omschrijving: "Advies en voordracht"
+        type: "V"
+        termijn: "5 jaar na afhandeling"
+      - omschrijving: "Niet doorgegaan"
+        type: "V"
+        termijn: "1 jaar na afhandeling"
+    soort_waardering: "Indicatief"
+    opmerkingen: >
+      Hieronder valt ook het benoemen van een decaan, rector magnificus
+      en de secretaris van de Raad van Toezicht.
