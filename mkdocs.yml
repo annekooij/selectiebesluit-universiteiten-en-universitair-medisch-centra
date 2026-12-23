@@ -1,0 +1,22 @@
+site_name: Selectielijst Universiteiten en UMC's
+site_description: Toegankelijke weergave van processen en bewaartermijnen uit de selectielijst
+site_author: Tilburg University
+
+theme:
+  name: material
+  language: nl
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - search.highlight
+    - search.suggest
+
+nav:
+  - Home: index.md
+  - Processen: processen/index.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
