@@ -5,6 +5,9 @@ on:
     paths:
       - "data/processen.yaml"
       - "scripts/generate_markdown.py"
+      - ".github/workflows/generate-markdown.yml"
+
+  workflow_dispatch:
 
 jobs:
   generate:
@@ -14,17 +17,22 @@ jobs:
       contents: write
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - run: pip install pyyaml python-slugify
+      - name: Install dependencies
+        run: pip install pyyaml python-slugify
 
-      - run: python scripts/generate_markdown.py
+      - name: Generate Markdown files
+        run: python scripts/generate_markdown.py
 
       - name: Commit generated Markdown
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Genereer Markdown-bestanden vanuit processen.yaml"
+          file_pattern: "docs/processen/*.md"
