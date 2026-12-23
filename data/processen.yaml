@@ -58,6 +58,5 @@ processen:
         type: "V"
         termijn: "1 jaar na afhandeling"
     soort_waardering: "Indicatief"
-    opmerkingen: >
-      Hieronder valt ook het benoemen van een decaan, rector magnificus
-      en de secretaris van de Raad van Toezicht.
+    opmerkingen: "Hieronder valt ook het benoemen van een decaan, rector magnificus
+      en de secretaris van de Raad van Toezicht."
